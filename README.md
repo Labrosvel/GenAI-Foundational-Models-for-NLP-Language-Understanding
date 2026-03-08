@@ -4,5 +4,10 @@
 # GenAI-Foundational-Models-for-NLP-Language-Understanding
 
 ## Fundamentals of Language Understanding
+- Converting Words to Features
+- Document Categorization Prediction with Torchtext
+- Document Categorization Training with Torchtext
+- Training the Model in PyTorch
+- Lab1a: Classifying Documents 
 
 ## Word2Vec and Sequence-to-Sequence Models
